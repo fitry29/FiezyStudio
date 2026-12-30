@@ -6,7 +6,7 @@ export const DEFAULT_PROFILE = {
   bio: 'Pick your letters, mix matte PLA colors, and feel the mechanical click. Built fresh for gifts, events, and everyday carry.',
   location: 'Malaysia',
   boothHours: 'Pop-up booths & custom orders',
-  whatsappNumber: '60126593905',
+  whatsappNumber: '601115053905',
   tiktokHandle: '@threedfiezy',
   tiktokUrl: 'https://www.tiktok.com/@threedfiezy',
   threadsHandle: '@afiz_bikers',
