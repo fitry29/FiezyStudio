@@ -1,0 +1,6 @@
+{
+  "name": "Fiezy 3D",
+  "description": "Mobile-first 3D printing contact hub, custom keycap clicker previewer, product gallery, and NFC digital business card.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
