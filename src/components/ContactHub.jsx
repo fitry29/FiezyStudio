@@ -33,7 +33,7 @@ export function ContactHub({
       <div className="flex items-start gap-4">
         <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-2xl border border-hairline bg-surface-muted">
           <img
-            src="/assets/aistudio/image_5632b446.png"
+            src="/assets/aistudio/fiezy_logo.jpg"
             alt={`${profile.brandName} yellow custom name clicker`}
             referrerPolicy="no-referrer"
             className="h-full w-full object-cover object-center"
